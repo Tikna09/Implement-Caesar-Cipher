@@ -7,7 +7,7 @@ Understand basic cryptographic techniques.
 Implement a simple algorithm for encryption and decryption.
 Learn how character shifting and ASCII values work in Python.
 Develop a basic interactive Python program that takes user input and returns secured output.
-How the Program Works
+# How the Program Works
 User Input:
 The user enters a message (plaintext).
 The user provides a numeric shift value.
@@ -21,10 +21,10 @@ The original message is restored accurately.
 Output:
 The program displays the encrypted text (ciphertext).
 It also displays the decrypted text to verify correctness.
-Features
+# Features
 Supports both uppercase and lowercase letters.
 Maintains non-alphabet characters as they are.
 Ensures correct wrap-around (e.g., Z shifted by 2 becomes B).
 Simple and user-friendly interface using Python's input() function.
-Conclusion
+# Conclusion
 This project successfully demonstrates how the Caesar Cipher works for securing text messages. It gives hands-on experience with fundamental cryptographic methods, string manipulation, ASCII operations, and Python programming logic. The project is useful for understanding how encryption and decryption algorithms operate at a basic level.
