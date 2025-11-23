@@ -28,3 +28,4 @@ Ensures correct wrap-around (e.g., Z shifted by 2 becomes B).
 Simple and user-friendly interface using Python's input() function.
 # Conclusion
 This project successfully demonstrates how the Caesar Cipher works for securing text messages. It gives hands-on experience with fundamental cryptographic methods, string manipulation, ASCII operations, and Python programming logic. The project is useful for understanding how encryption and decryption algorithms operate at a basic level.
+<img width="931" height="527" alt="Screenshot 2025-11-23 073504" src="https://github.com/user-attachments/assets/f3feb740-c1e0-4203-b1bb-816088f9a1b3" />
