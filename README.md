@@ -1,4 +1,4 @@
-# Project Description: Caesar Cipher Encryption & Decryption
+# Caesar Cipher Encryption & Decryption
 This project is a simple cryptography-based application that demonstrates how classical encryption techniques work. It implements the Caesar Cipher, one of the oldest and most famous encryption algorithms used in ancient times for secure communication.
 The Caesar Cipher works by shifting each alphabet in the message by a fixed number of positions. For example, with a shift of 3, A becomes D, B becomes E, and so on. This project allows the user to both encrypt and decrypt messages using a user-defined shift value.
 # Objective of the Project
